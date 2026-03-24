@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Navbar from './Navbar';
+import { ArrowRight } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -22,12 +23,19 @@ export default function Hero() {
         
         <div className="flex flex-col md:flex-row justify-between items-end gap-8 mt-auto">
           <div className="max-w-sm text-white/80 text-sm md:text-base">
-            <p className="mb-6">
+            <p className="mb-8 text-lg leading-relaxed">
               We connect you with licensed medical providers who can recommend customized treatment plans including prescription treatments.
             </p>
-            <button className="bg-[#FFDAB9] text-zinc-900 px-6 py-3 rounded-full font-medium hover:bg-[#ffcba4] transition-colors">
-              Get Started
-            </button>
+            <div className="flex flex-col items-start">
+              <button className="bg-[#FFDAB9] text-zinc-900 px-8 py-4 rounded-full font-semibold text-lg hover:bg-[#ffcba4] transition-all hover:scale-105 active:scale-95 flex items-center gap-2 shadow-xl shadow-[#FFDAB9]/20">
+                Get Started
+                <ArrowRight className="w-5 h-5" />
+              </button>
+              <p className="mt-4 text-xs font-medium text-white/60 uppercase tracking-wider flex items-center gap-2">
+                <span className="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span>
+                Takes only 2 minutes
+              </p>
+            </div>
           </div>
           
           <div className="text-right">
